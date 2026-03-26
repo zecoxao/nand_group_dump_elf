@@ -7,10 +7,6 @@ ps5 dump of nand groups 0, 1 and 2 (these contain your operating system files an
 * Anonymous: For help in getting the required coolstuff to reverse the protocol
 * John Törnblom : for ps5-payload-dev sdk
 
-## Usage
-
-TODO
-
 ## Requirements
 
 - ps5-payload-dev sdk precompiled
